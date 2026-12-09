@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -7,148 +8,171 @@
 <title>Simulasi Kredit BPR Tugu Artha Sejahtera</title>
 
 <style>
-
-body{
-    margin:0;
-    padding:20px;
-    background:#f4f4f4;
-    font-family:Arial,sans-serif;
+body {
+    margin: 0;
+    padding: 20px;
+    background: #f4f4f4;
+    font-family: Arial, sans-serif;
 }
 
-.simulasi-wrap{
-    max-width:500px;
-    margin:auto;
-    background:#fff;
-    padding:25px;
-    border-radius:20px;
-    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+.simulasi-wrap {
+    max-width: 500px;
+    margin: auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
 }
 
-.logo{
-    text-align:center;
-    margin-bottom:15px;
+.logo {
+    text-align: center;
+    margin-bottom: 15px;
 }
 
-.logo img{
-    max-width:120px;
+.logo img {
+    max-width: 120px;
 }
 
-h2{
-    text-align:center;
-    color:#b30000;
-    margin-bottom:25px;
+h2 {
+    text-align: center;
+    color: #b30000;
+    margin-bottom: 25px;
 }
 
-label{
-    font-weight:bold;
-    display:block;
-    margin-bottom:8px;
-    color:#333;
+.title-main {
+    text-align: center;
+    color: #b30000;
+    margin-bottom: 5px;
 }
 
-input,
-select{
-    width:100%;
-    padding:13px;
-    border:1px solid #ddd;
-    border-radius:12px;
-    margin-bottom:18px;
-    font-size:15px;
-    box-sizing:border-box;
+.title-sub {
+    text-align: center;
+    color: #333;
+    font-size: 20px;
+    margin-top: 0;
+    margin-bottom: 20px;
 }
 
-.button-group{
-    display:flex;
-    gap:10px;
+label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 8px;
+    color: #333;
 }
 
-.button-group button{
-    flex:1;
-    padding:14px;
-    border:none;
-    border-radius:12px;
-    color:#fff;
-    font-size:16px;
-    font-weight:bold;
-    cursor:pointer;
-    transition:0.3s;
+input, select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    margin-bottom: 18px;
+    font-size: 15px;
+    box-sizing: border-box;
 }
 
-.btn-hitung{
-    background:#b30000;
+.button-group {
+    display: flex;
+    gap: 10px;
 }
 
-.btn-hitung:hover{
-    background:#8d0000;
+.button-group button {
+    flex: 1;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
 }
 
-.btn-clear{
-    background:#888;
+.btn-hitung {
+    background: #b30000;
 }
 
-.btn-clear:hover{
-    background:#666;
+.btn-hitung:hover {
+    background: #8d0000;
 }
 
-.hasil{
-    margin-top:25px;
-    background:#f5f5f5;
-    padding:20px;
-    border-radius:15px;
-    display:none;
+.btn-clear {
+    background: #888;
 }
 
-.hasil p{
-    margin:10px 0;
-    color:#333;
+.btn-clear:hover {
+    background: #666;
 }
 
-.hasil span{
-    font-weight:bold;
-    color:#b30000;
-    font-size:18px;
+.hasil {
+    margin-top: 25px;
+    background: #f5f5f5;
+    padding: 20px;
+    border-radius: 15px;
+    display: none;
 }
 
-.note{
-    margin-top:15px;
-    font-size:13px;
-    color:#666;
-    line-height:1.5;
+.hasil p {
+    margin: 10px 0;
+    color: #333;
 }
 
-.footer{
-    margin-top:25px;
-    text-align:center;
-    font-size:13px;
-    color:#777;
+.hasil span {
+    font-weight: bold;
+    color: #b30000;
+    font-size: 18px;
 }
 
-.title-main{
-    text-align:center;
-    color:#b30000;
-    margin-bottom:5px;
+.hasil .detail {
+    font-size: 15px;
+    display: block;
+    margin-bottom: 12px;
 }
 
-.title-sub{
-    text-align:center;
-    color:#333;
-    font-size:20px;
-    margin-top:0;
-    margin-bottom:20px;
+.hasil .angsuran {
+    font-size: 23px;
 }
 
-@media(max-width:600px){
+.info-emas {
+    background: #fff8e8;
+    border: 1px solid #ead7a6;
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 18px;
+}
 
-    body{
-        padding:10px;
+.info-emas p {
+    margin: 7px 0;
+    color: #555;
+    font-size: 14px;
+}
+
+.info-emas strong {
+    color: #b30000;
+}
+
+.note {
+    margin-top: 15px;
+    font-size: 13px;
+    color: #666;
+    line-height: 1.5;
+}
+
+.footer {
+    margin-top: 25px;
+    text-align: center;
+    font-size: 13px;
+    color: #777;
+}
+
+@media(max-width:600px) {
+    body {
+        padding: 10px;
     }
 
-    .simulasi-wrap{
-        padding:20px;
+    .simulasi-wrap {
+        padding: 20px;
     }
-
 }
-
 </style>
 </head>
 
@@ -157,8 +181,7 @@ select{
 <div class="simulasi-wrap">
 
     <div class="logo">
-        <!-- GANTI URL LOGO DI BAWAH -->
-        <!-- <img src="logo.png"> -->
+        <!-- Masukkan logo perusahaan jika diperlukan -->
     </div>
 
     <h2 class="title-main">Simulasi Kredit</h2>
@@ -166,28 +189,72 @@ select{
 
     <label>Jenis Kredit</label>
 
-    <select id="jenis">
+    <select id="jenis" onchange="ubahForm()">
         <option value="umum">Kredit Umum</option>
         <option value="umkm">Kredit UMKM</option>
         <option value="asn">Kredit ASN</option>
         <option value="pppk">Kredit PPPK</option>
+        <option value="emas">Kredit Emas</option>
     </select>
 
-    <label>Jumlah Pinjaman</label>
+    <!-- FORM KREDIT REGULER -->
 
-    <input 
-        type="text" 
-        id="pinjaman"
-        placeholder="Contoh : 25.000.000"
-    >
+    <div id="formReguler">
 
-    <label>Lama Pinjaman (bulan)</label>
+        <label>Jumlah Pinjaman</label>
 
-    <input 
-        type="number" 
-        id="tenor"
-        placeholder="Contoh : 24"
-    >
+        <input
+            type="text"
+            id="pinjaman"
+            placeholder="Contoh : 25.000.000"
+        >
+
+        <label>Lama Pinjaman (bulan)</label>
+
+        <input
+            type="number"
+            id="tenor"
+            placeholder="Contoh : 24"
+        >
+
+    </div>
+
+    <!-- FORM KREDIT EMAS -->
+
+    <div id="formEmas" style="display:none">
+
+        <label>Harga Emas</label>
+
+        <input
+            type="text"
+            id="hargaEmas"
+            placeholder="Contoh : 50.000.000"
+        >
+
+        <div class="info-emas">
+
+            <p>Uang Muka (10%) :</p>
+            <strong id="uangMuka">Rp 0</strong>
+
+            <p>Pembiayaan (90%) :</p>
+            <strong id="pembiayaan">Rp 0</strong>
+
+        </div>
+
+        <label>Lama Pinjaman (bulan)</label>
+
+        <select id="tenorEmas">
+            <option value="">Pilih Tenor</option>
+            <option value="12">12 Bulan</option>
+            <option value="24">24 Bulan</option>
+            <option value="36">36 Bulan</option>
+            <option value="48">48 Bulan</option>
+            <option value="60">60 Bulan</option>
+        </select>
+
+    </div>
+
+    <!-- TOMBOL -->
 
     <div class="button-group">
 
@@ -201,261 +268,403 @@ select{
 
     </div>
 
+    <!-- OUTPUT -->
+
     <div class="hasil" id="hasil">
 
-        <p>Suku Bunga :</p>
-        <span id="bunga"></span>
+        <div id="hasilReguler">
 
-        <p>Angsuran per Bulan :</p>
-        <span id="angsuran"></span>
+            <p>Suku Bunga :</p>
+            <span id="bunga"></span>
+
+            <p>Angsuran per Bulan :</p>
+            <span id="angsuran" class="angsuran"></span>
+
+        </div>
+
+        <div id="hasilEmas" style="display:none">
+
+            <p>Harga Emas :</p>
+            <span id="outHarga" class="detail"></span>
+
+            <p>Uang Muka (10%) :</p>
+            <span id="outDP" class="detail"></span>
+
+            <p>Total Pembiayaan (90%) :</p>
+            <span id="outPembiayaan" class="detail"></span>
+
+            <p>Suku Bunga :</p>
+            <span class="detail">12% per tahun</span>
+
+            <p>Jangka Waktu :</p>
+            <span id="outTenor" class="detail"></span>
+
+            <p>Total Bunga :</p>
+            <span id="outBunga" class="detail"></span>
+
+            <p>Total Pembayaran :</p>
+            <span id="outTotal" class="detail"></span>
+
+            <p>Angsuran per Bulan :</p>
+            <span id="outAngsuran" class="angsuran"></span>
+
+        </div>
 
         <div class="note" id="note"></div>
 
     </div>
 
     <div class="footer">
-        PT. BPR Tugu Artha Sejahtera Kota Malang (Perseroda) berizin & diawasi oleh Otoritas Jasa Keuangan serta merupakan peserta penjaminan LPS
+        PT. BPR Tugu Artha Sejahtera Kota Malang (Perseroda)
+        berizin & diawasi oleh Otoritas Jasa Keuangan
+        serta merupakan peserta penjaminan LPS.
     </div>
 
 </div>
 
 <script>
 
-function rupiah(angka){
+// FORMAT RUPIAH
 
-    return new Intl.NumberFormat('id-ID',{
-        style:'currency',
-        currency:'IDR',
-        minimumFractionDigits:0
+function rupiah(angka) {
+    return new Intl.NumberFormat('id-ID', {
+        style: 'currency',
+        currency: 'IDR',
+        minimumFractionDigits: 0,
+        maximumFractionDigits: 0
     }).format(angka);
-
 }
 
-document.getElementById('pinjaman').addEventListener('keyup', function(){
+// FORMAT INPUT ANGKA
 
-    let angka = this.value.replace(/[^,\d]/g, '').toString();
+function formatAngka(input) {
+    let angka = input.value.replace(/\D/g, '');
 
-    let split = angka.split(',');
-
-    let sisa = split[0].length % 3;
-
-    let rupiah = split[0].substr(0, sisa);
-
-    let ribuan = split[0].substr(sisa).match(/\d{3}/gi);
-
-    if(ribuan){
-
-        let separator = sisa ? '.' : '';
-
-        rupiah += separator + ribuan.join('.');
-
+    if (!angka) {
+        input.value = '';
+        return;
     }
 
-    this.value = rupiah;
+    input.value = Number(angka).toLocaleString('id-ID');
+}
+
+// INPUT KREDIT REGULER
+
+document.getElementById('pinjaman')
+.addEventListener('input', function() {
+    formatAngka(this);
+});
+
+// INPUT HARGA EMAS
+
+document.getElementById('hargaEmas')
+.addEventListener('input', function() {
+
+    formatAngka(this);
+
+    hitungDP();
 
 });
 
-function hitungSimulasi(){
+// HITUNG DP DAN PEMBIAYAAN OTOMATIS
+
+function hitungDP() {
+
+    let harga = Number(
+        document.getElementById('hargaEmas')
+        .value.replace(/\./g, '')
+    ) || 0;
+
+    let dp = harga * 0.10;
+    let pembiayaan = harga * 0.90;
+
+    document.getElementById('uangMuka').innerText =
+        rupiah(dp);
+
+    document.getElementById('pembiayaan').innerText =
+        rupiah(pembiayaan);
+
+}
+
+// GANTI FORM BERDASARKAN JENIS KREDIT
+
+function ubahForm() {
 
     let jenis = document.getElementById('jenis').value;
 
-    let pinjaman = parseInt(
-        document.getElementById('pinjaman').value.replace(/\./g,'')
+    let emas = jenis === 'emas';
+
+    document.getElementById('formReguler').style.display =
+        emas ? 'none' : 'block';
+
+    document.getElementById('formEmas').style.display =
+        emas ? 'block' : 'none';
+
+    document.getElementById('hasil').style.display = 'none';
+
+}
+
+// HITUNG SIMULASI
+
+function hitungSimulasi() {
+
+    let jenis = document.getElementById('jenis').value;
+
+    // KHUSUS KREDIT EMAS
+
+    if (jenis === 'emas') {
+
+        hitungEmas();
+
+        return;
+
+    }
+
+    // KREDIT REGULER
+
+    let pinjaman = Number(
+        document.getElementById('pinjaman')
+        .value.replace(/\./g, '')
     );
 
-    let tenor = parseInt(
+    let tenor = Number(
         document.getElementById('tenor').value
     );
 
     let bunga = 0;
-
     let maksimalTenor = 0;
-
     let valid = true;
-
     let pesan = '';
 
-    if(!pinjaman || pinjaman < 1000000){
-
+    if (!pinjaman || pinjaman < 1000000) {
         alert('Minimal pinjaman Rp 1.000.000');
-
         return;
-
     }
 
-    if(!tenor){
-
+    if (!tenor || tenor <= 0) {
         alert('Lama pinjaman wajib diisi');
-
         return;
-
     }
 
     // KREDIT UMUM
-    if(jenis == 'umum'){
 
-        if(pinjaman >= 1000000 && pinjaman <= 25000000){
+    if (jenis === 'umum') {
 
+        if (pinjaman <= 25000000) {
             bunga = 18;
             maksimalTenor = 60;
-
         }
 
-        else if(pinjaman > 25000000 && pinjaman <= 100000000){
-
+        else if (pinjaman <= 100000000) {
             bunga = 15;
             maksimalTenor = 60;
-
         }
 
-        else if(pinjaman > 100000000){
-
+        else {
             bunga = 13;
             maksimalTenor = 120;
-
         }
 
     }
 
     // KREDIT UMKM
-    else if(jenis == 'umkm'){
 
-        if(pinjaman <= 50000000){
+    else if (jenis === 'umkm') {
 
-            bunga = 1; // 1% per bulan
+        if (pinjaman <= 50000000) {
+            bunga = 1;
             maksimalTenor = 24;
-
         }
 
-        else{
-
+        else {
             valid = false;
-
-            pesan =
-                'Kredit UMKM maksimal pinjaman Rp 50.000.000';
-
+            pesan = 'Kredit UMKM maksimal pinjaman Rp 50.000.000';
         }
 
     }
 
     // KREDIT ASN
-    else if(jenis == 'asn'){
 
-        if(pinjaman >= 1000000 && pinjaman <= 25000000){
+    else if (jenis === 'asn') {
 
+        if (pinjaman <= 25000000) {
             bunga = 15;
             maksimalTenor = 60;
-
         }
 
-        else if(pinjaman > 25000000 && pinjaman <= 50000000){
-
+        else if (pinjaman <= 50000000) {
             bunga = 14;
             maksimalTenor = 120;
-
         }
 
-        else if(pinjaman > 50000000 && pinjaman <= 100000000){
-
+        else if (pinjaman <= 100000000) {
             bunga = 13;
             maksimalTenor = 120;
-
         }
 
-        else if(pinjaman > 100000000){
-
+        else {
             bunga = 12;
             maksimalTenor = 120;
-
         }
 
-        if(tenor < 12){
-
+        if (tenor < 12) {
             valid = false;
-
-            pesan =
-                'Minimal tenor Kredit ASN adalah 12 bulan';
-
+            pesan = 'Minimal tenor Kredit ASN adalah 12 bulan';
         }
 
     }
 
     // KREDIT PPPK
-    else if(jenis == 'pppk'){
 
-        if(pinjaman >= 1000000 && pinjaman <= 50000000){
+    else if (jenis === 'pppk') {
 
+        if (pinjaman <= 50000000) {
             bunga = 10;
             maksimalTenor = 60;
-
         }
 
-        else if(pinjaman > 50000000){
-
+        else {
             bunga = 9;
             maksimalTenor = 60;
-
         }
 
     }
 
     // VALIDASI TENOR
-    if(tenor > maksimalTenor){
+
+    if (valid && tenor > maksimalTenor) {
 
         valid = false;
 
         pesan =
             'Maksimal tenor untuk pinjaman ini adalah ' +
-            maksimalTenor +
-            ' bulan';
+            maksimalTenor + ' bulan';
 
     }
 
-    if(!valid){
-
+    if (!valid) {
         alert(pesan);
-
         return;
-
     }
 
-    // PERHITUNGAN
+    // PERHITUNGAN REGULER
+
     let totalBunga = 0;
 
-    if(jenis == 'umkm'){
+    if (jenis === 'umkm') {
 
-        // Bunga flat 1% per bulan
-        totalBunga = pinjaman * (bunga / 100) * tenor;
+        totalBunga =
+            pinjaman * (bunga / 100) * tenor;
 
-    }else{
+    } else {
 
-        // Bunga flat per tahun
-        totalBunga = pinjaman * (bunga / 100) * (tenor / 12);
+        totalBunga =
+            pinjaman * (bunga / 100) * (tenor / 12);
 
     }
 
-    let totalPinjaman =
-        pinjaman + totalBunga;
+    let totalPinjaman = pinjaman + totalBunga;
 
-    let angsuran =
-        totalPinjaman / tenor;
+    let angsuran = totalPinjaman / tenor;
+
+    // TAMPILKAN OUTPUT REGULER
 
     document.getElementById('hasil').style.display = 'block';
 
-    document.getElementById('bunga').innerHTML =
-        (jenis == 'umkm')
+    document.getElementById('hasilReguler').style.display = 'block';
+
+    document.getElementById('hasilEmas').style.display = 'none';
+
+    document.getElementById('bunga').innerText =
+        jenis === 'umkm'
         ? bunga + '% / bulan'
         : bunga + '% / tahun';
 
-    document.getElementById('angsuran').innerHTML =
+    document.getElementById('angsuran').innerText =
         rupiah(angsuran);
 
-    document.getElementById('note').innerHTML =
-        '*Angsuran tersebut adalah simulasi / belum termasuk pembulatan';
+    document.getElementById('note').innerText =
+        '*Angsuran merupakan simulasi dan belum termasuk pembulatan.';
 
 }
 
-function resetForm(){
+// HITUNG KHUSUS KREDIT EMAS
+
+function hitungEmas() {
+
+    let harga = Number(
+        document.getElementById('hargaEmas')
+        .value.replace(/\./g, '')
+    );
+
+    let tenor = Number(
+        document.getElementById('tenorEmas').value
+    );
+
+    if (!harga || harga <= 0) {
+        alert('Harga emas wajib diisi');
+        return;
+    }
+
+    if (![12, 24, 36, 48, 60].includes(tenor)) {
+        alert('Silakan pilih tenor 12 sampai 60 bulan');
+        return;
+    }
+
+    // PERHITUNGAN
+
+    let dp = harga * 0.10;
+
+    let pembiayaan = harga * 0.90;
+
+    let bunga = 12;
+
+    let totalBunga =
+        pembiayaan * (bunga / 100) * (tenor / 12);
+
+    let totalPembayaran =
+        pembiayaan + totalBunga;
+
+    let angsuran =
+        totalPembayaran / tenor;
+
+    // OUTPUT EMAS
+
+    document.getElementById('hasil').style.display = 'block';
+
+    document.getElementById('hasilReguler').style.display = 'none';
+
+    document.getElementById('hasilEmas').style.display = 'block';
+
+    document.getElementById('outHarga').innerText =
+        rupiah(harga);
+
+    document.getElementById('outDP').innerText =
+        rupiah(dp);
+
+    document.getElementById('outPembiayaan').innerText =
+        rupiah(pembiayaan);
+
+    document.getElementById('outTenor').innerText =
+        tenor + ' Bulan';
+
+    document.getElementById('outBunga').innerText =
+        rupiah(totalBunga);
+
+    document.getElementById('outTotal').innerText =
+        rupiah(totalPembayaran);
+
+    document.getElementById('outAngsuran').innerText =
+        rupiah(angsuran);
+
+    document.getElementById('note').innerText =
+        '*Simulasi Kredit Emas menggunakan bunga flat 12% per tahun. Angsuran belum termasuk pembulatan.';
+
+}
+
+// RESET FORM
+
+function resetForm() {
 
     document.getElementById('jenis').selectedIndex = 0;
 
@@ -463,7 +672,19 @@ function resetForm(){
 
     document.getElementById('tenor').value = '';
 
+    document.getElementById('hargaEmas').value = '';
+
+    document.getElementById('tenorEmas').value = '';
+
+    document.getElementById('uangMuka').innerText =
+        rupiah(0);
+
+    document.getElementById('pembiayaan').innerText =
+        rupiah(0);
+
     document.getElementById('hasil').style.display = 'none';
+
+    ubahForm();
 
 }
 
